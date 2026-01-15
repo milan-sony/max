@@ -33,7 +33,7 @@ export default function IndexPage() {
 
                         {/* CTA */}
                         <Link to="/home">
-                            <Button className="w-full h-14 text-lg font-medium shadow-lg hover:shadow-xl transition-all duration-300 flex items-center justify-center gap-2 group font-roboto-mono">
+                            <Button className="w-full h-12 text-sm font-medium shadow-lg hover:shadow-xl transition-all duration-300 flex items-center justify-center gap-2 group font-roboto-mono">
                                 <PlayCircle className="w-5 h-5" />
                                 Start Talking
                                 <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" />
