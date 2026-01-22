@@ -1,4 +1,4 @@
-import { Mic, PlayCircle, ArrowRight } from "lucide-react";
+import { PlayCircle, ArrowRight, AudioLines } from "lucide-react";
 import { Link } from 'react-router-dom';
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
@@ -18,17 +18,17 @@ export default function IndexPage() {
                     <CardContent className="p-8 text-center">
                         {/* Icon */}
                         <div className="w-20 h-20 mx-auto mb-8 bg-muted rounded-2xl flex items-center justify-center">
-                            <Mic className="w-12 h-12 text-foreground" />
+                            <AudioLines className="w-12 h-12 text-foreground" />
                         </div>
 
                         {/* Title */}
-                        <h1 className="text-2xl md:text-5xl font-bold tracking-tight mb-4 font-roboto">
-                            MAX
+                        <h1 className="text-2xl md:text-5xl font-black mb-4 font-roboto uppercase tracking-wide">
+                            Orbit
                         </h1>
 
                         {/* Description */}
                         <p className="text-sm text-muted-foreground mb-8 max-w-sm mx-auto leading-relaxed font-roboto-mono">
-                            Voice Assistant for everyday tasks.
+                            Voice Assistant for everyday tasks that revolves around your needs.
                         </p>
 
                         {/* CTA */}
